@@ -1,0 +1,7 @@
+===== TICKET 4822 RESTRICTED =====
+2026-12-10T10:28:01+00:00
+1 listener-4822.log
+0d49241641952b95c726ffa39685a143b6e7875f1bd1cceb31e2621f43fc90d3  listener-4822.log
+OK: không thấy canary
+Scanner exit code: 0
+2026-12-10 10:23:21.978758700 +0000 workspace/out/fees.csv

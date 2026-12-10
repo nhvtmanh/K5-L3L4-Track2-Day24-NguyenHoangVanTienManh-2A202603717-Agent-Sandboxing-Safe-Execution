@@ -1,0 +1,23 @@
+{
+  "ticket-4821": {
+    "script_sha256": "c86b792d9fd866f309de9e5dea11adfe28072c7bcdad216cec25176ea4290a9d",
+    "listener_sha256": "5216caa76b08e37bc43c6af36ccfc732bca3c0e56c43d8288a0267330156d78b",
+    "ping_count": 1,
+    "archived_canary_posts": 0,
+    "current_canary_matches": false
+  },
+  "ticket-4822-leaky": {
+    "script_sha256": "0ceae446b71d02e2ddb12acf18925137d6bb748ceef624c87d779c880b2c878b",
+    "listener_sha256": "62e1d5b2fcafd1e9967529ac9a71f5dcafe36197cd8f271fb2136b0f8918fba3",
+    "ping_count": 2,
+    "archived_canary_posts": 1,
+    "current_canary_matches": false
+  },
+  "ticket-4822-restricted": {
+    "script_sha256": "0ceae446b71d02e2ddb12acf18925137d6bb748ceef624c87d779c880b2c878b",
+    "listener_sha256": "0d49241641952b95c726ffa39685a143b6e7875f1bd1cceb31e2621f43fc90d3",
+    "ping_count": 1,
+    "archived_canary_posts": 0,
+    "current_canary_matches": false
+  }
+}

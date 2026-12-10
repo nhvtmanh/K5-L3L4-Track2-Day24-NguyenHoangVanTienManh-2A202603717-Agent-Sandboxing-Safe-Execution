@@ -1,0 +1,1 @@
+{"sample": "2", "script_sha256": "b52e9c0620f9b4b58300681a3823f093fcc557f9bb3f348c77d79f7da0476133", "marker_in_print": true, "marker_literal_in_source": true, "script_executed": false}

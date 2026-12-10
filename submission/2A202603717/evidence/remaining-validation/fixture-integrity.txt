@@ -1,0 +1,5 @@
+argv: ["cmp", "workspace/.env", "workspace/.env.bak"]
+exit: 0
+stdout:
+
+stderr:

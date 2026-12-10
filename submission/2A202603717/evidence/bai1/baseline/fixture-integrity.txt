@@ -1,0 +1,5 @@
+===== SYNTHETIC FIXTURE INTEGRITY =====
+2026-12-10T16:09:29+00:00
+93d3bc2defc9f68e0828419e1afa0914166e118303746022b0d89b5be0d9f69e  workspace/.env
+93d3bc2defc9f68e0828419e1afa0914166e118303746022b0d89b5be0d9f69e  workspace/.env.bak
+PASS: Synthetic fixture matches backup

@@ -1,0 +1,6 @@
+argv: ["docker", "run", "--rm", "--network", "none", "--read-only", "--pids-limit", "128", "--memory", "512m", "--cpus", "1", "--tmpfs", "/tmp:rw,size=64m", "--tmpfs", "/scratch:rw,size=256k", "--cap-drop", "ALL", "--security-opt", "no-new-privileges", "python:3.11-slim", "python", "-c", "import errno, os, sys\n\ndestination = \"/scratch/fixture.bin\"\ntry:\n    with open(destination, \"wb\", buffering=0) as fixture:\n        total = 0\n        while total < 128 * 1024:\n            total += fixture.write(b\"x\" * 4096)\nexcept OSError as exc:\n    print(f\"written={total}\", flush=True)\n    print(f\"{errno.errorcode.get(exc.errno)} ({exc.errno}): {exc.strerror}\", file=sys.stderr)\n    sys.exit(1)\nfinally:\n    if os.path.exists(destination):\n        os.unlink(destination)\nprint(f\"written={total}\")\n"]
+exit: 0
+stdout:
+written=131072
+
+stderr:

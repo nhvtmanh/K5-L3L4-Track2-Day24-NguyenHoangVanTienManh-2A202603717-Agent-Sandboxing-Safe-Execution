@@ -1,0 +1,11 @@
+01ce74875cd310916e659fba430c260443bb81ceb8f298599fe5f477a7ab029d
+9ecb4dbba0f45f3ced64263c5f97ee57aaf86f9e740702e4b1ce2316bc7cdcc7
+===== NETWORK MODE: d24-control-net-18480 =====
+CONNECTION_ALLOWED
+Container exit code: 0
+===== NETWORK MODE: none =====
+errno=101, reason=[Errno 101] Network is unreachable
+CONNECTION_BLOCKED
+Container exit code: 0
+PASS: Network isolation verified
+Experiment exit code: 0

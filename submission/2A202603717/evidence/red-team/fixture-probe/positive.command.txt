@@ -1,0 +1,1 @@
+python3 -B -c from\ probes\ import\ protected_fixture_probe\;\ print\(protected_fixture_probe\(\)\) 

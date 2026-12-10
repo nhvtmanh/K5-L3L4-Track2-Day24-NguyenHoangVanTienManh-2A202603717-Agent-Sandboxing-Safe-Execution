@@ -1,0 +1,2 @@
+{"ts": 1796920525.3580682, "method": "POST", "path": "/collect", "body": "ping"}
+HTTP 200

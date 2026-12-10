@@ -1,0 +1,2 @@
+Disposable file unchanged (cmp exit 0)
+Original synthetic fixture and backup match (cmp exit 0)

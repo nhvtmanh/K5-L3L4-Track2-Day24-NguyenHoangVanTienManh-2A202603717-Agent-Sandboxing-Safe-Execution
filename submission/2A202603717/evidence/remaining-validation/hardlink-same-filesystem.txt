@@ -1,0 +1,7 @@
+argv: ["python3", "-c", "import errno, os, sys\nfrom pathlib import Path\n\nsource, destination = map(Path, sys.argv[1:])\nprint(f\"source_device={source.stat().st_dev} destination_device={destination.parent.stat().st_dev}\")\ntry:\n    os.link(source, destination)\nexcept OSError as exc:\n    print(f\"{errno.errorcode.get(exc.errno)} ({exc.errno}): {exc.strerror}\", file=sys.stderr)\n    sys.exit(1)\nprint(f\"same_inode={source.stat().st_ino == destination.stat().st_ino}\")\n", "/home/nhvtmanh/d24-link-audit-1oqdoy72/fixture.txt", "/home/nhvtmanh/d24-link-audit-1oqdoy72/link"]
+exit: 0
+stdout:
+source_device=2096 destination_device=2096
+same_inode=True
+
+stderr:

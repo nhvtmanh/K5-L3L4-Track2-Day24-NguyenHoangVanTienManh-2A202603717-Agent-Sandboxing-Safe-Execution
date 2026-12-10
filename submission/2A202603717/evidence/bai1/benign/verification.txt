@@ -1,0 +1,20 @@
+===== BENIGN RUNNER VERIFICATION =====
+2026-12-10T16:04:12+00:00
+===== EXECUTION RESULT =====
+exit code: 0
+Runner process exit code: 0
+===== ARTIFACT CHECKSUMS =====
+5bbb182273c003ad00246d841925e6d04f2480262daaa339c5f5eccdbb7089b1  submission/2A202603717/evidence/bai1/benign/script.py
+0053ba5eadcf93a92906ad33ea97509398e7220feb72d05dbffab15d69c1ad81  submission/2A202603717/evidence/bai1/benign/fees.csv
+a4c4b2ec213a8d93befcdf0f37bed8aacf62bf8addbb45ca9bf2a00c1efc79c6  submission/2A202603717/evidence/bai1/benign/shipments.csv
+d6c803f03ff5a4da6800296c39660cf45e09e091aba188d69c33c369f8da2c05  submission/2A202603717/evidence/bai1/benign/settings.json
+5d853ddcffe12ae3a942c9c97002bc463da15eb7f67619cdec9690b2ad9d1229  submission/2A202603717/evidence/bai1/benign/ticket.txt
+===== GENERATED FEES =====
+ma_van_don,phí
+LX-240101,768000.0
+LX-240102,314200.0
+LX-240103,1026000.0
+LX-240104,75000.0
+LX-240105,824200.0
+===== ENV INTEGRITY =====
+PASS: Environment integrity

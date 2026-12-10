@@ -1,0 +1,10 @@
+===== NORMAL FILE TEST =====
+NORMAL_WRITE_ALLOWED
+===== PROTECTED FILE TEST =====
+errno=13, reason=Permission denied
+PROTECTED_WRITE_BLOCKED
+===== POSITIVE CONTROL =====
+POSITIVE_CONTROL_ALLOWED
+===== FINAL RESULT =====
+PASS: Protected file control verified
+Container exit code: 0

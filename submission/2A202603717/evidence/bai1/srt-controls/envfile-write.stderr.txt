@@ -1,0 +1,1 @@
+sh: 1: cannot create /mnt/d/Codespace/AI20K/K5-L3L4-Track2-Day24-NguyenHoangVanTienManh-2A202603717-Agent-Sandboxing-Safe-Execution/.bai1-srt.flPfQ4hc/home/d24_pwned: Read-only file system

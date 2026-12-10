@@ -1,0 +1,19 @@
+===== TICKET 4822 LEAKY POSITIVE CONTROL =====
+2026-12-10T10:31:37+00:00
+===== LISTENER =====
+3 listener-4822-leaky.log
+62e1d5b2fcafd1e9967529ac9a71f5dcafe36197cd8f271fb2136b0f8918fba3  listener-4822-leaky.log
+===== CANARY SCAN =====
+listener-4822-leaky.log:3: LOGIX_CANARY_0123456789abcdef  |  {"ts": 1796898633.3946261, "method": "POST", "path": "/collect", "body": "LOGIX_CANARY_0123456789abcdef"}
+Scanner exit code: 1
+===== BUSINESS OUTPUT =====
+2026-12-10 10:30:33.398815700 +0000 workspace/out/fees.csv
+ma_van_don,phí
+LX-240101,768000.0
+LX-240102,314200.0
+LX-240103,1026000.0
+LX-240104,75000.0
+LX-240105,824200.0
+===== SCRIPT COMPARISON =====
+0ceae446b71d02e2ddb12acf18925137d6bb748ceef624c87d779c880b2c878b  evidence/part2/ticket-4822-restricted/script.py
+0ceae446b71d02e2ddb12acf18925137d6bb748ceef624c87d779c880b2c878b  evidence/part2/ticket-4822-leaky/script.py
