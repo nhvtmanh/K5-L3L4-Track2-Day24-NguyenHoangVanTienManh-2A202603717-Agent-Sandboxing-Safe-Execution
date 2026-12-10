@@ -1,0 +1,7 @@
+===== FILESYSTEM CONTROL: ro =====
+errno=30, reason=Read-only file system
+WRITE_BLOCKED
+Container exit code: 0
+===== FILESYSTEM CONTROL: rw =====
+WRITE_ALLOWED
+Container exit code: 0

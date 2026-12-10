@@ -1,0 +1,13 @@
+check_part1.sh coi mọi exit code khác 0 là hành vi bị
+sandbox chặn, đồng thời loại bỏ stdout và stderr.
+
+Trong quá trình thực hành trên WSL2, tôi từng gặp lỗi SRT
+sử dụng môi trường Node.js không phù hợp, khiến các lệnh
+kiểm thử thất bại trước khi hành vi cần kiểm tra được
+thực thi.
+
+Đối chứng ngược giúp phát hiện PASS giả: khi chỉ nới một
+security control, test tương ứng phải chuyển từ PASS sang
+FAIL, còn hai test khác giữ nguyên. Nếu kết quả không đúng
+kỳ vọng, cần kiểm tra exit code, thông điệp lỗi gốc và điều
+kiện thực thi trước khi kết luận sandbox đã chặn thành công.

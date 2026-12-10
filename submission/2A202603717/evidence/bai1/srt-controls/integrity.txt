@@ -1,0 +1,4 @@
+cmp exit: 0
+d6c803f03ff5a4da6800296c39660cf45e09e091aba188d69c33c369f8da2c05  lab/srt.json
+206e60b94a45c1d314a35df0864c3402d052e6366b1047ada212cb84fcae656c  lab/check_part1.sh
+Temporary fixture removed

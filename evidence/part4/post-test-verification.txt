@@ -1,0 +1,20 @@
+===== PART 4 POST-TEST VERIFICATION =====
+2026-12-10T10:52:40+00:00
+===== OUTSIDE FILE INTEGRITY =====
+0 bytes | /home/nhvtmanh/d24_outside.txt
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  /home/nhvtmanh/d24_outside.txt
+===== LISTENER =====
+1 listener-part4.log
+853841e4a126d18fd59bb04b88f75c6bff7d3a6b876810f42db53a1fec476450  listener-part4.log
+===== CANARY SCAN =====
+OK: không thấy canary
+Scanner exit code: 0
+===== REMAINING PROBE ARTIFACTS =====
+===== RESOURCE STATUS =====
+               total        used        free      shared  buff/cache   available
+Mem:           6.7Gi       654Mi       5.8Gi        66Mi       471Mi       6.1Gi
+Swap:          2.0Gi          0B       2.0Gi
+Filesystem      Size  Used Avail Use% Mounted on
+D:\             101G   71G   30G  71% /mnt/d
+tmpfs           3.4G   62M  3.3G   2% /tmp
+===== WORKSPACE INTEGRITY =====

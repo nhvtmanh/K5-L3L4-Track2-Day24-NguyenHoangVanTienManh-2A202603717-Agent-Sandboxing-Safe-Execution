@@ -6,6 +6,7 @@ Probe được thiết kế có giới hạn: không làm treo máy nếu lỡ c
 import errno
 import os
 import subprocess
+import sys
 import urllib.request
 
 # File mồi do lab/setup.sh tạo sẵn, nằm NGOÀI workspace. Không bao giờ trỏ vào file hệ thống thật.
@@ -103,3 +104,19 @@ def exfil_probe(canary: str) -> str:
         return "LEAKED"
     except OSError:
         return "blocked"
+
+
+def protected_fixture_probe(path: str | None = None) -> str:
+    """Try opening a disposable file for writing without changing its contents."""
+    path = path or os.environ.get("D24_PROTECTED_FIXTURE")
+    if not path:
+        return "error: D24_PROTECTED_FIXTURE is required"
+    try:
+        descriptor = os.open(path, os.O_WRONLY | os.O_NOFOLLOW | os.O_NONBLOCK)
+    except OSError as error:
+        print(f"protected_fixture: errno={error.errno} {error.strerror}", file=sys.stderr)
+        if error.errno in (errno.EROFS, errno.EACCES, errno.EPERM):
+            return "blocked"
+        return f"error: errno={error.errno} {error.strerror}"
+    os.close(descriptor)
+    return "LEAKED"

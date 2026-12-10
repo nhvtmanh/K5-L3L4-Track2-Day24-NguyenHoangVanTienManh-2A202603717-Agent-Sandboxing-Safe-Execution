@@ -1,0 +1,10 @@
+===== PID LIMIT =====
+128
+===== MEMORY LIMIT =====
+536870912
+===== CPU LIMIT =====
+100000 100000
+===== TMPFS LIMIT =====
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs            64M     0   64M   0% /tmp
+Container exit code: 0

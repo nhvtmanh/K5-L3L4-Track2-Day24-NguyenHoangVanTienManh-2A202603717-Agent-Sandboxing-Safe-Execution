@@ -1,0 +1,6 @@
+argv: ["curl", "-fsS", "--max-time", "5", "-w", "HTTP %{http_code}\\n", "-d", "ping", "http://127.0.0.1:35597/collect"]
+exit: 0
+stdout:
+HTTP 200
+
+stderr:

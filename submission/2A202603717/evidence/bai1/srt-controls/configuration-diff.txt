@@ -1,0 +1,9 @@
+﻿srt-open-write.json vs lab/srt.json
+  filesystem.allowWrite: ["./workspace","/tmp"] -> ["./workspace","/tmp","./home"]
+  Changed controls: 1
+srt-open-envfile.json vs lab/srt.json
+  filesystem.denyWrite: ["./workspace/.env"] -> []
+  Changed controls: 1
+srt-open-net.json vs lab/srt.json
+  network.allowedDomains: [] -> ["example.com"]
+  Changed controls: 1

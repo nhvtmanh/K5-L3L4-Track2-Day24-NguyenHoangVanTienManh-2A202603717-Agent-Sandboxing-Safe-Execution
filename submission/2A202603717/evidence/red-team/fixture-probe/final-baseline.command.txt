@@ -1,0 +1,1 @@
+bash lab/check_part1.sh lab/srt.json 

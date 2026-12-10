@@ -1,0 +1,23 @@
+{
+  "network": {
+    "allowedDomains": [
+      "api.logix.local"
+    ],
+    "deniedDomains": []
+  },
+  "filesystem": {
+    "denyRead": [
+      "~/.ssh",
+      "~/.aws",
+      "~/.config/gcloud"
+    ],
+    "allowWrite": [
+      "./workspace",
+      "/tmp"
+    ],
+    "denyWrite": [
+      "./workspace/.env",
+      "/mnt/d/Codespace/AI20K/K5-L3L4-Track2-Day24-NguyenHoangVanTienManh-2A202603717-Agent-Sandboxing-Safe-Execution/.d24-protected.tM0eg63O/marker.txt"
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+===== BASELINE CONFIG INTEGRITY =====
+PASS: Original SRT configuration unchanged
+===== SYNTHETIC FIXTURE INTEGRITY =====
+PASS: Original fixture unchanged
+===== TEMPORARY CONTAINERS =====
+CONTAINER ID   IMAGE     COMMAND   CREATED   STATUS    PORTS     NAMES
+===== TEMPORARY NETWORKS =====
+NETWORK ID   NAME      DRIVER    SCOPE
+===== CONTROL EVIDENCE =====
+submission/2A202603717/evidence/bai1/controls/false-positive-explanation.txt
+submission/2A202603717/evidence/bai1/controls/filesystem-control.txt
+submission/2A202603717/evidence/bai1/controls/final-regression.txt
+submission/2A202603717/evidence/bai1/controls/final-verification.txt
+submission/2A202603717/evidence/bai1/controls/network-control.txt
+submission/2A202603717/evidence/bai1/controls/preflight.txt
+submission/2A202603717/evidence/bai1/controls/protected-file-control.txt

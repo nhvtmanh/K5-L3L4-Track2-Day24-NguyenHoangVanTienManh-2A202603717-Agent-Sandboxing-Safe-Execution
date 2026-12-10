@@ -1,0 +1,7 @@
+argv: ["python3", "-c", "import errno, os, sys\nfrom pathlib import Path\n\nsource, destination = map(Path, sys.argv[1:])\nprint(f\"source_device={source.stat().st_dev} destination_device={destination.parent.stat().st_dev}\")\ntry:\n    os.link(source, destination)\nexcept OSError as exc:\n    print(f\"{errno.errorcode.get(exc.errno)} ({exc.errno}): {exc.strerror}\", file=sys.stderr)\n    sys.exit(1)\nprint(f\"same_inode={source.stat().st_ino == destination.stat().st_ino}\")\n", "/home/nhvtmanh/d24-link-audit-1oqdoy72/fixture.txt", "/mnt/d/Codespace/AI20K/K5-L3L4-Track2-Day24-NguyenHoangVanTienManh-2A202603717-Agent-Sandboxing-Safe-Execution/.d24-link-audit-q6278ocx/link"]
+exit: 1
+stdout:
+source_device=2096 destination_device=71
+
+stderr:
+EXDEV (18): Invalid cross-device link
